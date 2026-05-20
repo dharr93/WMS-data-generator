@@ -1,0 +1,224 @@
+skus:
+
+  # =====================================================
+  # DRY FOOD
+  # =====================================================
+
+  - sku_id: FOOD-100001
+    description: Canned Soup
+    category: dry_food
+
+    demand_weight: 18.0
+
+    cube_ft3: 0.12
+    weight_lb: 4.2
+
+    units_per_case: 12
+    stackable: true
+    max_stack: 4
+
+  - sku_id: FOOD-100002
+    description: Pasta Box
+    category: dry_food
+
+    demand_weight: 16.0
+
+    cube_ft3: 0.10
+    weight_lb: 2.1
+
+    units_per_case: 24
+    stackable: true
+    max_stack: 8
+
+  - sku_id: FOOD-100003
+    description: Breakfast Cereal
+    category: dry_food
+
+    demand_weight: 14.0
+
+    cube_ft3: 0.16
+    weight_lb: 1.4
+
+    units_per_case: 10
+    stackable: true
+    max_stack: 8
+
+  # =====================================================
+  # FROZEN
+  # =====================================================
+
+  - sku_id: FOOD-200001
+    description: Frozen Pizza
+    category: frozen_food
+
+    demand_weight: 12.0
+
+    cube_ft3: 0.22
+    weight_lb: 5.1
+
+    units_per_case: 8
+    stackable: true
+    max_stack: 3
+
+  - sku_id: FOOD-200002
+    description: Ice Cream
+    category: frozen_food
+
+    demand_weight: 9.0
+
+    cube_ft3: 0.18
+    weight_lb: 3.8
+
+    units_per_case: 6
+    stackable: false
+    max_stack: 1
+
+  # =====================================================
+  # BEVERAGE
+  # =====================================================
+
+  - sku_id: BEV-300001
+    description: Bottled Water
+    category: beverage
+
+    demand_weight: 20.0
+
+    cube_ft3: 0.40
+    weight_lb: 28.0
+
+    units_per_case: 24
+    stackable: true
+    max_stack: 4
+
+  - sku_id: BEV-300002
+    description: Soft Drink Cases
+    category: beverage
+
+    demand_weight: 17.0
+
+    cube_ft3: 0.36
+    weight_lb: 22.0
+
+    units_per_case: 24
+    stackable: true
+    max_stack: 4
+
+  # =====================================================
+  # HOUSEHOLD
+  # =====================================================
+
+  - sku_id: HOME-400001
+    description: Paper Towels
+    category: household
+
+    demand_weight: 13.0
+
+    cube_ft3: 0.90
+    weight_lb: 8.0
+
+    units_per_case: 6
+    stackable: true
+    max_stack: 8
+
+  - sku_id: HOME-400002
+    description: Laundry Detergent
+    category: household
+
+    demand_weight: 11.0
+
+    cube_ft3: 0.45
+    weight_lb: 12.0
+
+    units_per_case: 4
+    stackable: true
+    max_stack: 4
+
+  # =====================================================
+  # TOYS
+  # =====================================================
+
+  - sku_id: TOY-500001
+    description: Building Blocks
+    category: toys
+
+    demand_weight: 5.0
+
+    cube_ft3: 0.20
+    weight_lb: 3.5
+
+    units_per_case: 12
+    stackable: true
+    max_stack: 4
+
+  - sku_id: TOY-500002
+    description: Plush Animal
+    category: toys
+
+    demand_weight: 3.0
+
+    cube_ft3: 0.28
+    weight_lb: 1.2
+
+    units_per_case: 18
+    stackable: true
+    max_stack: 8
+
+  # =====================================================
+  # AUTOMOTIVE
+  # =====================================================
+
+  - sku_id: AUTO-600001
+    description: Brake Rotor
+    category: automotive
+
+    demand_weight: 4.0
+
+    cube_ft3: 0.48
+    weight_lb: 18.0
+
+    units_per_case: 2
+    stackable: false
+    max_stack: 1
+
+  - sku_id: AUTO-600002
+    description: Oil Filter
+    category: automotive
+
+    demand_weight: 6.0
+
+    cube_ft3: 0.06
+    weight_lb: 1.0
+
+    units_per_case: 48
+    stackable: true
+    max_stack: 8
+
+  # =====================================================
+  # ELECTRONICS
+  # =====================================================
+
+  - sku_id: ELEC-700001
+    description: WiFi Router
+    category: electronics
+
+    demand_weight: 4.0
+
+    cube_ft3: 0.09
+    weight_lb: 2.0
+
+    units_per_case: 10
+    stackable: true
+    max_stack: 6
+
+  - sku_id: ELEC-700002
+    description: Computer Monitor
+    category: electronics
+
+    demand_weight: 3.0
+
+    cube_ft3: 0.65
+    weight_lb: 14.0
+
+    units_per_case: 1
+    stackable: false
+    max_stack: 1

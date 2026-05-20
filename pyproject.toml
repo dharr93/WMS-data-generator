@@ -1,0 +1,8 @@
+[project]
+name = "wms-data-generator"
+version = "0.1.0"
+dependencies = [
+    "numpy",
+    "simpy",
+    "pyyaml",
+]

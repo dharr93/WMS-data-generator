@@ -1,0 +1,242 @@
+distribution_nodes:
+
+  - name: Joliet_IL
+    metro: Chicago
+    state: IL
+    region: Midwest
+    node_type: mega_dc
+
+    distance_miles: 510
+
+    market_weight: 1.75
+    urban_density_penalty: 0.10
+
+    primary_corridor:
+      - I-55
+
+  - name: Alliance_TX
+    metro: Dallas-Fort Worth
+    state: TX
+    region: South
+    node_type: mega_dc
+
+    distance_miles: 445
+
+    market_weight: 1.65
+    urban_density_penalty: 0.08
+
+    primary_corridor:
+      - I-30
+      - I-40
+
+  - name: McDonough_GA
+    metro: Atlanta
+    state: GA
+    region: Southeast
+    node_type: mega_dc
+
+    distance_miles: 370
+
+    market_weight: 1.70
+    urban_density_penalty: 0.10
+
+    primary_corridor:
+      - I-22
+      - I-20
+      - I-75
+
+  - name: Katy_TX
+    metro: Houston
+    state: TX
+    region: South
+    node_type: regional_dc
+
+    distance_miles: 560
+
+    market_weight: 1.45
+    urban_density_penalty: 0.12
+
+    primary_corridor:
+      - I-40
+      - I-30
+      - I-45
+
+  - name: Edwardsville_IL
+    metro: StLouis
+    state: IL
+    region: Midwest
+    node_type: regional_dc
+
+    distance_miles: 280
+
+    market_weight: 1.15
+    urban_density_penalty: 0.07
+
+    primary_corridor:
+      - I-55
+
+  - name: Lebanon_TN
+    metro: Nashville
+    state: TN
+    region: Southeast
+    node_type: regional_dc
+
+    distance_miles: 220
+
+    market_weight: 1.20
+    urban_density_penalty: 0.06
+
+    primary_corridor:
+      - I-40
+
+  - name: Plainfield_IN
+    metro: Indianapolis
+    state: IN
+    region: Midwest
+    node_type: regional_dc
+
+    distance_miles: 375
+
+    market_weight: 1.25
+    urban_density_penalty: 0.09
+
+    primary_corridor:
+      - I-40
+      - I-65
+      - I-70
+
+  - name: Shepherdsville_KY
+    metro: Louisville
+    state: KY
+    region: Midwest
+    node_type: parcel_air_hub
+
+    distance_miles: 380
+
+    market_weight: 1.35
+    urban_density_penalty: 0.08
+
+    primary_corridor:
+      - I-40
+      - I-65
+
+  - name: Rickenbacker_OH
+    metro: Columbus
+    state: OH
+    region: Midwest
+    node_type: mega_dc
+
+    distance_miles: 560
+
+    market_weight: 1.50
+    urban_density_penalty: 0.09
+
+    primary_corridor:
+      - I-40
+      - I-71
+
+  - name: Hebron_KY
+    metro: Cincinnati
+    state: KY
+    region: Midwest
+    node_type: parcel_air_hub
+
+    distance_miles: 480
+
+    market_weight: 1.30
+    urban_density_penalty: 0.08
+
+    primary_corridor:
+      - I-40
+      - I-71
+
+  - name: Romulus_MI
+    metro: Detroit
+    state: MI
+    region: Midwest
+    node_type: automotive_dc
+
+    distance_miles: 720
+
+    market_weight: 1.25
+    urban_density_penalty: 0.13
+
+    primary_corridor:
+      - I-69
+      - I-75
+
+  - name: Ontario_CA
+    metro: LosAngeles
+    state: CA
+    region: West
+    node_type: mega_dc
+
+    distance_miles: 1760
+
+    market_weight: 1.80
+    urban_density_penalty: 0.18
+
+    primary_corridor:
+      - I-40
+      - I-15
+
+  - name: Pooler_GA
+    metro: Savannah
+    state: GA
+    region: Southeast
+    node_type: port_dc
+
+    distance_miles: 650
+
+    market_weight: 1.35
+    urban_density_penalty: 0.07
+
+    primary_corridor:
+      - I-22
+      - I-20
+      - I-16
+
+  - name: Elizabeth_NJ
+    metro: Newark
+    state: NJ
+    region: Northeast
+    node_type: port_dc
+
+    distance_miles: 1080
+
+    market_weight: 1.45
+    urban_density_penalty: 0.25
+
+    primary_corridor:
+      - I-81
+      - I-78
+
+  - name: LehighValley_PA
+    metro: Philadelphia
+    state: PA
+    region: Northeast
+    node_type: mega_dc
+
+    distance_miles: 980
+
+    market_weight: 1.40
+    urban_density_penalty: 0.12
+
+    primary_corridor:
+      - I-81
+      - I-78
+
+  - name: Schertz_TX
+    metro: SanAntonio
+    state: TX
+    region: South
+    node_type: regional_dc
+
+    distance_miles: 735
+
+    market_weight: 1.05
+    urban_density_penalty: 0.10
+
+    primary_corridor:
+      - I-40
+      - I-35

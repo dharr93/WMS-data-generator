@@ -1,0 +1,124 @@
+truck_types:
+
+  - type: dry_van_53
+    description: Standard 53-foot dry van
+
+    probability_weight: 0.52
+
+    capacity:
+      pallets: 26
+      max_weight_lb: 44000
+      cube_ft3: 4050
+
+    operational:
+      average_speed_mph: 58
+      loading_time_mean_hr: 1.6
+      unloading_time_mean_hr: 1.5
+
+    compatible_categories:
+      - dry_food
+      - beverage
+      - household
+      - toys
+      - apparel
+      - general_merchandise
+
+  - type: reefer_53
+    description: Refrigerated trailer
+
+    probability_weight: 0.18
+
+    capacity:
+      pallets: 24
+      max_weight_lb: 42000
+      cube_ft3: 3900
+
+    operational:
+      average_speed_mph: 56
+      loading_time_mean_hr: 1.9
+      unloading_time_mean_hr: 1.8
+
+    compatible_categories:
+      - frozen_food
+      - chilled_food
+      - pharmaceutical
+
+  - type: intermodal_container_40
+    description: 40-foot intermodal container
+
+    probability_weight: 0.08
+
+    capacity:
+      pallets: 20
+      max_weight_lb: 44000
+      cube_ft3: 2400
+
+    operational:
+      average_speed_mph: 50
+      loading_time_mean_hr: 2.4
+      unloading_time_mean_hr: 2.1
+
+    compatible_categories:
+      - import_goods
+      - electronics
+      - household
+      - apparel
+
+  - type: day_cab_regional
+    description: Regional short-haul trailer
+
+    probability_weight: 0.12
+
+    capacity:
+      pallets: 14
+      max_weight_lb: 26000
+      cube_ft3: 1800
+
+    operational:
+      average_speed_mph: 52
+      loading_time_mean_hr: 1.1
+      unloading_time_mean_hr: 1.0
+
+    compatible_categories:
+      - general_merchandise
+      - parcel
+      - retail_replenishment
+
+  - type: parcel_step_van
+    description: Parcel transfer vehicle
+
+    probability_weight: 0.06
+
+    capacity:
+      pallets: 4
+      max_weight_lb: 8000
+      cube_ft3: 600
+
+    operational:
+      average_speed_mph: 40
+      loading_time_mean_hr: 0.6
+      unloading_time_mean_hr: 0.5
+
+    compatible_categories:
+      - parcel
+      - ecommerce
+
+  - type: sprinter_van
+    description: Expedite van
+
+    probability_weight: 0.04
+
+    capacity:
+      pallets: 2
+      max_weight_lb: 3500
+      cube_ft3: 400
+
+    operational:
+      average_speed_mph: 62
+      loading_time_mean_hr: 0.3
+      unloading_time_mean_hr: 0.3
+
+    compatible_categories:
+      - expedited
+      - automotive
+      - pharmaceutical
